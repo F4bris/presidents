@@ -1,0 +1,11 @@
+{
+  "presidents": {
+    "title": "Presidentes de EE.UU.",
+    "seeBiography": "Ver Biografía",
+    "vicepresidents": "Vicepresidentes"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 The White House Association, inc Todos los derechos reservados.",
+    "developedBy": "Desarrollado por"
+  }
+}
